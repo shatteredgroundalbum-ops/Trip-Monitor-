@@ -1,2 +1,2 @@
 # Trip Monitor app updates
-Latest Trip Monitor installer for the in-app Update button. Version 1.0.10 (build 11).
+Latest Trip Monitor installer for the in-app Update button. Version 1.0.28 (build 29).
